@@ -46,3 +46,5 @@ you need to set header x-auth to your new token: (works for about 30 min.)
 - GET https://hackathon.postbank.de:443/bank-api/blau/postbankid/ 
 - GET https://hackathon.postbank.de:443/bank-api/blau/postbankid/accounts 
 ... 
+
+Slides: 
